@@ -1,0 +1,40 @@
+{
+  "task_spec": {
+    "schema_family": "task_spec",
+    "schema_version": "1.0",
+    "scenario_id": "approved-issue",
+    "task_id": "task-001",
+    "task_type": "validator_report",
+    "required_capabilities": ["analysis", "validator_health"],
+    "min_capability_fit": 0.8,
+    "authorization_required": true
+  },
+  "operator_snapshot": {
+    "schema_family": "operator_snapshot",
+    "schema_version": "1.0",
+    "operator_id": "op-001",
+    "authorized": true,
+    "capabilities": ["analysis", "validator_health", "reporting"],
+    "alignment_score": 0.91,
+    "reputation_score": 0.88
+  },
+  "health_snapshot": {
+    "schema_family": "health_snapshot",
+    "schema_version": "1.0",
+    "node_id": "node-001",
+    "health_score": 0.93,
+    "status": "healthy"
+  },
+  "recent_task_inventory": {
+    "schema_family": "recent_task_inventory",
+    "schema_version": "1.0",
+    "window_id": "window-7d",
+    "recent_tasks": [
+      {
+        "task_id": "task-old-001",
+        "task_type": "yield_summary",
+        "required_capabilities": ["analysis"]
+      }
+    ]
+  }
+}

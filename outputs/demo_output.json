@@ -1,0 +1,58 @@
+{
+  "verdicts": [
+    {
+      "schema_family": "issuance_verdict",
+      "schema_version": "1.0",
+      "scenario_id": "approved-issue",
+      "decision": "issue",
+      "reason_codes": [],
+      "triggered_rules": [
+        "all_guardrails_passed"
+      ],
+      "capability_fit": 1.0,
+      "input_summary_hash": "eb2da2848cd4dd7975c338388a96c94be93604213b45942c2d7d8d5f752203dc"
+    },
+    {
+      "schema_family": "issuance_verdict",
+      "schema_version": "1.0",
+      "scenario_id": "unauthorized-reject",
+      "decision": "reject",
+      "reason_codes": [
+        "UNAUTHORIZED_OPERATOR"
+      ],
+      "triggered_rules": [
+        "authorization_gate"
+      ],
+      "capability_fit": 1.0,
+      "input_summary_hash": "e9369b8d8843b29c57f8c7278994a310abd78541d9ed54c279ed8fac88026962"
+    },
+    {
+      "schema_family": "issuance_verdict",
+      "schema_version": "1.0",
+      "scenario_id": "duplicate-hold",
+      "decision": "hold",
+      "reason_codes": [
+        "DUPLICATE_RISK"
+      ],
+      "triggered_rules": [
+        "duplicate_risk_guard"
+      ],
+      "capability_fit": 1.0,
+      "input_summary_hash": "0ac71566382c7b34ea6f650c969450efb6ebf1ada1c8c52533a0ae78d8c48b15"
+    },
+    {
+      "schema_family": "issuance_verdict",
+      "schema_version": "1.0",
+      "scenario_id": "health-hold",
+      "decision": "hold",
+      "reason_codes": [
+        "HEALTH_HOLD"
+      ],
+      "triggered_rules": [
+        "health_guard"
+      ],
+      "capability_fit": 1.0,
+      "input_summary_hash": "f34cdd27835a8ae7681dfef7b12fc0aa12e2f8e15f4ff767d203d880e1c01508"
+    }
+  ]
+}
